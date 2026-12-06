@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta name="description" content="TechHaven — smarter tech, better life. Discover premium electronics and gadgets.">
+  <title>TechHaven — Smarter Tech. Better Life.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">
+    <div class="wrap top-inner">
+      <span>✦ Free Shipping on orders over $99</span>
+      <span>Need help? <a href="mailto:support@techhaven.example">1-800-555-0199</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#home" aria-label="TechHaven home">
+        <span class="brand-mark">T</span>
+        <span><strong>TECH<span>HAVEN</span></strong><small>SMARTER TECH. BETTER LIFE.</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#products">Shop</a>
+        <a href="#categories">Categories</a>
+        <a href="#deals">Deals</a>
+        <a href="#products">New arrivals</a>
+        <a href="#reviews">Blog</a>
+        <a href="#footer">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn search-toggle" aria-label="Search">⌕</button>
+        <button class="icon-btn cart-open" aria-label="Open cart">🛒<i class="cart-count">0</i></button>
+      </div>
+    </div>
+    <div class="search-panel wrap" hidden>
+      <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products">
+      <span>Press Enter to filter products</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="wrap hero-content">
+        <div class="eyebrow"><span></span> SMARTER TECH. BETTER LIFE.</div>
+        <h1>UPGRADE TO<br><em>NEXT GEN</em></h1>
+        <p>Discover cutting-edge gadgets designed to power your world.</p>
+        <div class="benefits">
+          <div><b>◇</b><span>PREMIUM<br>QUALITY</span></div>
+          <div><b>⇢</b><span>FAST &amp; FREE<br>SHIPPING</span></div>
+          <div><b>↻</b><span>EASY<br>RETURNS</span></div>
+          <div><b>◷</b><span>24/7<br>SUPPORT</span></div>
+        </div>
+        <a class="btn btn-orange" href="#products">SHOP NOW <span>→</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Premium headphones, smartphone and smartwatch"></div>
+    </section>
+
+    <section class="section wrap" id="categories">
+      <div class="section-heading">
+        <h2>SHOP BY CATEGORY <i></i></h2>
+        <a href="#products" class="muted-link">View all categories <b>»</b></a>
+      </div>
+      <div class="category-grid">
+        <button class="category active" data-category="all"><span>♫</span> Headphones</button>
+        <button class="category" data-category="watches"><span>◷</span> Smart watches</button>
+        <button class="category" data-category="phones"><span>▣</span> Smartphones</button>
+        <button class="category" data-category="laptops"><span>▱</span> Laptops</button>
+        <button class="category" data-category="cameras"><span>▧</span> Cameras</button>
+        <button class="category" data-category="speakers"><span>◖</span> Speakers</button>
+        <button class="category" data-category="gaming"><span>⌘</span> Gaming</button>
+        <button class="category" data-category="drones"><span>✈</span> Drones</button>
+      </div>
+    </section>
+
+    <section class="section wrap" id="products">
+      <div class="section-heading">
+        <h2>FEATURED PRODUCTS <i></i></h2>
+        <a href="#products" class="muted-link" id="viewAll">View all products <b>»</b></a>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="headphones" data-name="TechHaven AirPods Pro 2">
+          <div class="product-photo"><span class="tag">NEW</span><img src="assets/airpods.png" alt="TechHaven AirPods Pro 2"></div>
+          <div class="product-info"><h3>TechHaven AirPods Pro 2</h3><div class="price">$249.99</div><div class="rating">★★★★★ <small>(128)</small></div><div class="product-bottom"><button class="add-btn" data-name="TechHaven AirPods Pro 2" data-price="249.99">ADD TO CART</button><button class="quick-add" aria-label="Add AirPods to cart" data-name="TechHaven AirPods Pro 2" data-price="249.99">＋</button></div></div>
+        </article>
+        <article class="product-card" data-category="watches" data-name="TH Watch Ultra">
+          <div class="product-photo"><img src="assets/watch.png" alt="TH Watch Ultra"></div>
+          <div class="product-info"><h3>TH Watch Ultra</h3><div class="price">$399.99</div><div class="rating">★★★★★ <small>(96)</small></div><div class="product-bottom"><button class="add-btn" data-name="TH Watch Ultra" data-price="399.99">ADD TO CART</button><button class="quick-add" aria-label="Add watch to cart" data-name="TH Watch Ultra" data-price="399.99">＋</button></div></div>
+        </article>
+        <article class="product-card" data-category="phones" data-name="TH Phone 15 Pro Max">
+          <div class="product-photo"><img src="assets/phone.png" alt="TH Phone 15 Pro Max"></div>
+          <div class="product-info"><h3>TH Phone 15 Pro Max</h3><div class="price">$1,199.99</div><div class="rating">★★★★★ <small>(210)</small></div><div class="product-bottom"><button class="add-btn" data-name="TH Phone 15 Pro Max" data-price="1199.99">ADD TO CART</button><button class="quick-add" aria-label="Add phone to cart" data-name="TH Phone 15 Pro Max" data-price="1199.99">＋</button></div></div>
+        </article>
+        <article class="product-card" data-category="laptops" data-name="TechHaven AeroBook 14">
+          <div class="product-photo"><span class="tag">SALE</span><img src="assets/laptop.png" alt="TechHaven AeroBook 14"></div>
+          <div class="product-info"><h3>TechHaven AeroBook 14</h3><div class="price">$899.99 <del>$1,199.99</del></div><div class="rating">★★★★★ <small>(74)</small></div><div class="product-bottom"><button class="add-btn" data-name="TechHaven AeroBook 14" data-price="899.99">ADD TO CART</button><button class="quick-add" aria-label="Add laptop to cart" data-name="TechHaven AeroBook 14" data-price="899.99">＋</button></div></div>
+        </article>
+        <article class="product-card" data-category="cameras" data-name="TH Capture X1 Camera">
+          <div class="product-photo"><img src="assets/camera.png" alt="TH Capture X1 Camera"></div>
+          <div class="product-info"><h3>TH Capture X1 Camera</h3><div class="price">$1,049.99</div><div class="rating">★★★★★ <small>(58)</small></div><div class="product-bottom"><button class="add-btn" data-name="TH Capture X1 Camera" data-price="1049.99">ADD TO CART</button><button class="quick-add" aria-label="Add camera to cart" data-name="TH Capture X1 Camera" data-price="1049.99">＋</button></div></div>
+        </article>
+        <article class="product-card" data-category="speakers" data-name="TH SoundBoom 360">
+          <div class="product-photo"><img src="assets/speaker.png" alt="TH SoundBoom 360"></div>
+          <div class="product-info"><h3>TH SoundBoom 360</h3><div class="price">$199.99</div><div class="rating">★★★★★ <small>(112)</small></div><div class="product-bottom"><button class="add-btn" data-name="TH SoundBoom 360" data-price="199.99">ADD TO CART</button><button class="quick-add" aria-label="Add speaker to cart" data-name="TH SoundBoom 360" data-price="199.99">＋</button></div></div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No products found. Try another search.</p>
+    </section>
+
+    <section class="deal-banner wrap" id="deals">
+      <div class="deal-copy">
+        <span class="deal-kicker">LIMITED TIME OFFER</span>
+        <h2>SAVE UP TO <em>30%</em></h2>
+        <p>Big savings on top tech picks.</p>
+        <div class="countdown" aria-label="Offer countdown">
+          <div><strong id="days">02</strong><small>DAYS</small></div>
+          <div><strong id="hours">14</strong><small>HRS</small></div>
+          <div><strong id="minutes">36</strong><small>MINS</small></div>
+          <div><strong id="seconds">48</strong><small>SECS</small></div>
+        </div>
+        <a class="btn btn-orange" href="#products">SHOP DEALS <span>→</span></a>
+      </div>
+      <div class="deal-image" role="img" aria-label="Featured electronics offer"></div>
+    </section>
+
+    <section class="section wrap reviews" id="reviews">
+      <div class="section-heading"><h2>WHAT OUR CUSTOMERS SAY <i></i></h2><a href="#reviews" class="muted-link">View all reviews <b>»</b></a></div>
+      <div class="review-grid">
+        <article class="review-card"><div class="stars">★★★★★</div><p>“Amazing quality and super fast delivery! TechHaven is my go-to store for all things tech.”</p><strong>Alex M.</strong><small>Verified Buyer</small></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>“The products are genuine and the customer support is outstanding. Highly recommended!”</p><strong>Jessica R.</strong><small>Verified Buyer</small></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>“Great deals and a wide range of gadgets. I always find something new and exciting here.”</p><strong>David L.</strong><small>Verified Buyer</small></article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div class="wrap footer-grid">
+      <div class="footer-about"><a class="brand" href="#home"><span class="brand-mark">T</span><span><strong>TECH<span>HAVEN</span></strong><small>SMARTER TECH. BETTER LIFE.</small></span></a><p>Your destination for premium electronics and gadgets. Quality tech, trusted service, always.</p><div class="socials"><a href="#footer">f</a><a href="#footer">◎</a><a href="#footer">𝕏</a><a href="#footer">▶</a></div></div>
+      <div><h4>SHOP</h4><a href="#products">All Products</a><a href="#products">New Arrivals</a><a href="#products">Best Sellers</a><a href="#deals">Deals &amp; Offers</a><a href="#products">Gift Cards</a></div>
+      <div><h4>CUSTOMER SERVICE</h4><a href="#footer">Help Center</a><a href="#footer">Shipping &amp; Delivery</a><a href="#footer">Returns &amp; Refunds</a><a href="#footer">Track Your Order</a><a href="#footer">Warranty Information</a></div>
+      <div><h4>COMPANY</h4><a href="#footer">About Us</a><a href="#footer">Careers</a><a href="#reviews">Blog</a><a href="#footer">Privacy Policy</a><a href="#footer">Terms &amp; Conditions</a></div>
+      <div class="newsletter"><h4>STAY CONNECTED</h4><p>Subscribe to get the latest updates, exclusive offers, and new arrivals.</p><form id="newsletterForm"><input type="email" placeholder="Enter your email" required aria-label="Email address"><button aria-label="Subscribe">➤</button></form><small id="newsletterMessage"></small><div class="payments">VISA　▣　PayPal　 Pay　G Pay</div></div>
+    </div>
+    <div class="copyright">© 2024 TechHaven. All rights reserved.</div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-head"><h2>Your cart <span class="cart-count">0</span></h2><button class="cart-close" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Your cart is empty.</p></div>
+    <div class="cart-total"><span>Subtotal</span><strong id="cartTotal">$0.00</strong></div>
+    <button class="checkout-btn" id="checkoutBtn">CHECKOUT</button>
+    <p class="cart-note">Free shipping on orders over $99</p>
+  </aside>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
